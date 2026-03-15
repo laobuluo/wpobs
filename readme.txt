@@ -1,7 +1,7 @@
 === wpobs ===
 
 Contributors: laobuluo
-Donate link: https://www.lezaiyun.com/donate/
+Donate link: https://www.laojiang.me/donate/
 Tags:WordPress对象存储,WordPress加速,华为云对象存储,华为云OBS
 Requires at least: 4.5.0
 Tested up to: 6.7.2
@@ -24,13 +24,13 @@ WordPress同步附件内容远程至华为云对象存储中，实现网站数�
 5. 支持本地和对象存储分离和同步
 6. 优化重构加速上传
 
-插件安装方法：[https://www.lezaiyun.com/1106.html](https://www.lezaiyun.com/1106.html)
+插件安装方法：[https://www.laojiang.me/5974.html](https://www.laojiang.me/5974.html)
 
 ## 网站支持
 
-* [老蒋玩运营](https://www.laojiang.me/ "老蒋玩运营")
+* [主机评价网](https://www.zhujipingjia.com/ "主机评价网")
 
-* [乐在云](https://www.lezaiyun.com/ "乐在云工作室")
+* [乐在云](https://www.lezaiyun.com/ "乐在云")
 
 * 欢迎加入插件和站长微信公众号：老蒋朋友圈（公众号）
 
